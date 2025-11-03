@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Box, Button } from "@mui/material";
 import Swal from "sweetalert2";
-import { deleteTask, getTask, updateTask } from "../services/allApi";
+import { deleteTask, getTask, updateTask } from "../services/Allapi";
 import { FaTrashAlt } from "react-icons/fa";
 import { FaEdit } from "react-icons/fa";
 

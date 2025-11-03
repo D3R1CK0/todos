@@ -6,7 +6,7 @@ import { ImCross } from "react-icons/im";
 import { Link } from "react-router-dom";
 import Swal from "sweetalert2";
 import Preview from "./Preview";
-import { addTask } from "./services/Allapi";
+import { addTask } from "../services/Allapi";
 
 const Home = () => {
   const [task, setTask] = useState("");
